@@ -1,4 +1,12 @@
-# pyy
+<p align="center"><img src="docs/assets/banner.png" alt="pyy: Write YAML directly in your Python code and convert it to plain Python" width="880"></p>
+
+<p align="center"><strong>Write YAML directly in your Python code and convert it to plain Python</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/python-pyy/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-pyy?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Install</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>pyy</h1>
 
 A Python preprocessor that lets you write YAML directly in your Python code.
 
